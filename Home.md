@@ -1,5 +1,5 @@
 ## HeartTeam
-![](https://github.com/szarp/HeartTeam/src/img/logo.png)
+![](https://github.com/Szarp/HeartTeam/blob/master/src/img/logo.png)
 ### Czym jest HeartTeam
 
 System czujników przeznaczony do pomiarów człowieka. Nie są indywidualne ale przeznaczone do pomiarowania grupy ludzi.
@@ -22,4 +22,3 @@ Czujnik jest modułowy. Biorąc pod uwagę miejsce pracy, możemy opytamlnie dos
 
 ### Więcej
 HeartTeam nie jest przeznaczony tylko do pomiaru tętna. Podmienienie modułu pulsometru (na np. akcelerometr) umożliwi głębszą analizę. Dzięki centralizacji pomiarów, możemy oczujnikować całego człowieka (akcelerometry na każdą kończynę, czy pomiar temperatury w różnych miejscach. 
-
