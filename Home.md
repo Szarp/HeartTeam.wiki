@@ -1,5 +1,5 @@
 ## HeartTeam
-
+![](https://github.com/szarp/HeartTeam/src/img/logo.png)
 ### Czym jest HeartTeam
 
 System czujników przeznaczony do pomiarów człowieka. Nie są indywidualne ale przeznaczone do pomiarowania grupy ludzi.
