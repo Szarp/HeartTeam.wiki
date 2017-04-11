@@ -1,6 +1,6 @@
-## Heart Team
+## HeartTeam
 
-### Czym jest Heart Team
+### Czym jest HeartTeam
 
 System czujników przeznaczony do pomiarów człowieka. Nie są indywidualne ale przeznaczone do pomiarowania grupy ludzi.
 
